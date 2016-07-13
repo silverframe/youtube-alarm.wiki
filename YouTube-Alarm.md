@@ -35,8 +35,9 @@ They will log in to this app with google. From there they can set a specific pla
 ### Technical
 
 #### Screens
-* Setting the alarm and the video playlist
-* Screen with the list of alarms
+* Log-in Screen
+* Setting the alarm
+* List of alarms
 * Alarm alert screen
 
 #### External services
