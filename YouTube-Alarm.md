@@ -59,7 +59,8 @@ They will log in to this app with google. From there they can set a specific pla
   * Videos
 
 #### Data models
-* [list all Parse data models your app will need]
+* Alarm
+* Video Playlist 
 
 [Back to top ^](#)
 
