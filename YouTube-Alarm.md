@@ -26,7 +26,7 @@ My goal is to allow people to wake up in the way that is most effective to them.
 It's targeting people who have trouble staying awake even though they have switched off their alarm or pressed the snooze alarm one too many times.
 
 #### Experience
-They will log in to this app with google. From there they can set a specific playlist of videos they want to watch when they wake up. When the alarm is supposed to go off, the app plays a video and the user can choose to turn it off, snooze or continue to watch the video in it's entirety. If the alarm is not switched off, the app will continue to play the video at a louder volume.
+They will log in to this app with Google. From there they can set a specific playlist of videos they want to watch when they wake up. When the alarm is supposed to go off, the app plays a video and the user can choose to turn it off, snooze or continue to watch the video in its entirety. If the alarm is not switched off, the app will continue to play the video at a louder volume.
 
 [Back to top ^](#)
 
